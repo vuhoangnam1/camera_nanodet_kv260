@@ -1,6 +1,7 @@
 # chi dua 8 thu muc nay len GitHub
 /*
 !/.gitignore
+!/README.md
 !/python/
 !/models_train/
 !/vivado_project/
