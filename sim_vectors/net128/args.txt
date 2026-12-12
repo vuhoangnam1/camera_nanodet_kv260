@@ -1,0 +1,1 @@
++MEM=/home/claude/work/vivado/sim_vectors/net128/mem_init.hex +EXP=/home/claude/work/vivado/sim_vectors/net128/mem_exp.hex +NW=98560 +BASE=100000 +DESC=100000 +NDESC=131

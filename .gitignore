@@ -1,0 +1,19 @@
+# chi dua 8 thu muc nay len GitHub
+/*
+!/.gitignore
+!/python/
+!/models_train/
+!/vivado_project/
+!/tb/
+!/sim_vectors/
+!/output/
+!/rtl/
+!/constraints/
+
+# vector cua tb_alarm_rand (khong dung nua)
+/sim_vectors/alarm_rand/
+
+# Vivado: chi giu file project va block design, bo file sinh ra khi chay
+/vivado_project/*
+!/vivado_project/camera_nanodet.xpr
+!/vivado_project/camera_nanodet.srcs/

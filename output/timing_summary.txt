@@ -1,0 +1,1893 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date              : Tue Oct 27 13:18:08 2026
+| Host              : DESKTOP-M8B343C running 64-bit major release  (build 9200)
+| Command           : report_timing_summary -max_paths 10 -file D:/camera_nanodet/vivado/backup/output/timing_summary.txt
+| Design            : camera_bd_wrapper
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.29 08-03-2020
+| Temperature Grade : C
+--------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (2)
+6. checking no_output_delay (1)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (2)
+------------------------------
+ There are 0 input ports with no input delay specified.
+
+ There are 2 input ports with no input delay but user has a false path constraint. (MEDIUM)
+
+
+6. checking no_output_delay (1)
+-------------------------------
+ There are 0 ports with no output delay specified.
+
+ There is 1 port with no output delay but user has a false path constraint (MEDIUM)
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      0.660        0.000                      0               222810        0.010        0.000                      0               222810        3.500        0.000                       0                 79655  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock     Waveform(ns)       Period(ns)      Frequency(MHz)
+-----     ------------       ----------      --------------
+clk_pl_0  {0.000 5.000}      10.000          100.000         
+clk_pl_1  {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+clk_pl_0            0.660        0.000                      0               222810        0.010        0.000                      0               222810        3.500        0.000                       0                 79655  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk_pl_0
+  To Clock:  clk_pl_0
+
+Setup :            0  Failing Endpoints,  Worst Slack        0.660ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.010ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        3.500ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.660ns  (required time - arrival time)
+  Source:                 camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/alarm_core_0/inst/u_eng/rs_reg[15]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_pl_0 rise@10.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        8.953ns  (logic 4.044ns (45.168%)  route 4.909ns (54.832%))
+  Logic Levels:           19  (CARRY8=5 DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2 LUT4=2 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.269ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.878ns = ( 12.878 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.333ns
+    Clock Pessimism Removal (CPR):    0.185ns
+  Clock Uncertainty:      0.160ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.312ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      3.066ns (routing 1.584ns, distribution 1.482ns)
+  Clock Net Delay (Destination): 2.662ns (routing 1.450ns, distribution 1.212ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.066     3.333    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X22Y105        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y105        FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.114     3.447 f  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/Q
+                         net (fo=6, routed)           0.606     4.053    camera_bd_i/alarm_core_0/inst/u_eng/lhs[4]
+    SLICE_X26Y102        LUT1 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.188     4.241 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36/O
+                         net (fo=1, routed)           0.200     4.441    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36_n_0
+    SLICE_X23Y102        CARRY8 (Prop_CARRY8_SLICEL_CI_O[5])
+                                                      0.319     4.760 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9/O[5]
+                         net (fo=2, routed)           0.655     5.415    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9_n_10
+    SLICE_X22Y102        LUT2 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.137     5.552 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19/O
+                         net (fo=1, routed)           0.012     5.564    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19_n_0
+    SLICE_X22Y102        CARRY8 (Prop_CARRY8_SLICEL_S[6]_CO[7])
+                                                      0.171     5.735 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3/CO[7]
+                         net (fo=1, routed)           0.030     5.765    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3_n_0
+    SLICE_X22Y103        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     5.830 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2/CO[7]
+                         net (fo=1, routed)           0.030     5.860    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2_n_0
+    SLICE_X22Y104        CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.093     5.953 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_1/O[2]
+                         net (fo=1, routed)           0.415     6.368    camera_bd_i/alarm_core_0/inst/u_eng/rhs/A[18]
+    DSP48E2_X5Y42        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_A[18]_A2_DATA[18])
+                                                      0.258     6.626 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA_INST/A2_DATA[18]
+                         net (fo=1, routed)           0.000     6.626    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA.A2_DATA<18>
+    DSP48E2_X5Y42        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_A2_DATA[18]_A2A1[18])
+                                                      0.114     6.740 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA_INST/A2A1[18]
+                         net (fo=1, routed)           0.000     6.740    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA.A2A1<18>
+    DSP48E2_X5Y42        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_A2A1[18]_U[21])
+                                                      0.700     7.440 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER_INST/U[21]
+                         net (fo=1, routed)           0.000     7.440    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER.U<21>
+    DSP48E2_X5Y42        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_U[21]_U_DATA[21])
+                                                      0.067     7.507 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA_INST/U_DATA[21]
+                         net (fo=1, routed)           0.000     7.507    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA.U_DATA<21>
+    DSP48E2_X5Y42        DSP_ALU (Prop_DSP_ALU_DSP48E2_U_DATA[21]_ALU_OUT[21])
+                                                      0.727     8.234 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU_INST/ALU_OUT[21]
+                         net (fo=1, routed)           0.000     8.234    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU.ALU_OUT<21>
+    DSP48E2_X5Y42        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[21]_P[21])
+                                                      0.146     8.380 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_OUTPUT_INST/P[21]
+                         net (fo=2, routed)           0.364     8.744    camera_bd_i/alarm_core_0/inst/u_eng/rhs_n_84
+    SLICE_X22Y108        LUT4 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.224     8.968 r  camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27/O
+                         net (fo=1, routed)           0.013     8.981    camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27_n_0
+    SLICE_X22Y108        CARRY8 (Prop_CARRY8_SLICEL_S[1]_CO[2])
+                                                      0.145     9.126 f  camera_bd_i/alarm_core_0/inst/u_eng/tm_reg[0][3]_i_10/CO[2]
+                         net (fo=5, routed)           0.411     9.537    camera_bd_i/alarm_core_0/inst/u_eng/iou_ok0898_in
+    SLICE_X22Y130        LUT5 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.082     9.619 r  camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2/O
+                         net (fo=6, routed)           0.244     9.863    camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2_n_0
+    SLICE_X21Y132        LUT2 (Prop_B6LUT_SLICEM_I1_O)
+                                                      0.082     9.945 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[1][7]_i_6/O
+                         net (fo=95, routed)          1.050    10.995    camera_bd_i/alarm_core_0/inst/u_eng/ti_reg[3]_0
+    SLICE_X25Y154        LUT4 (Prop_H5LUT_SLICEM_I0_O)
+                                                      0.090    11.085 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[15][7]_i_2/O
+                         net (fo=3, routed)           0.564    11.649    camera_bd_i/alarm_core_0/inst/u_eng/have_free_reg_3
+    SLICE_X26Y143        LUT6 (Prop_H6LUT_SLICEL_I4_O)
+                                                      0.137    11.786 r  camera_bd_i/alarm_core_0/inst/u_eng/rs[15]_i_3/O
+                         net (fo=1, routed)           0.219    12.005    camera_bd_i/alarm_core_0/inst/u_eng_n_214
+    SLICE_X28Y143        LUT6 (Prop_D6LUT_SLICEM_I4_O)
+                                                      0.185    12.190 r  camera_bd_i/alarm_core_0/inst/rs[15]_i_1/O
+                         net (fo=1, routed)           0.096    12.286    camera_bd_i/alarm_core_0/inst/u_eng/rs_reg[15]_0
+    SLICE_X28Y143        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rs_reg[15]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                     10.000    10.000 r  
+    PS8_X0Y0             PS8                          0.000    10.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181    10.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035    10.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.662    12.878    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X28Y143        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rs_reg[15]/C
+                         clock pessimism              0.185    13.063    
+                         clock uncertainty           -0.160    12.903    
+    SLICE_X28Y143        FDRE (Setup_DFF_SLICEM_C_D)
+                                                      0.043    12.946    camera_bd_i/alarm_core_0/inst/u_eng/rs_reg[15]
+  -------------------------------------------------------------------
+                         required time                         12.946    
+                         arrival time                         -12.286    
+  -------------------------------------------------------------------
+                         slack                                  0.660    
+
+Slack (MET) :             0.665ns  (required time - arrival time)
+  Source:                 camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][1]/CE
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_pl_0 rise@10.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        8.817ns  (logic 3.926ns (44.528%)  route 4.891ns (55.472%))
+  Logic Levels:           19  (CARRY8=5 DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2 LUT3=1 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.278ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.870ns = ( 12.870 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.333ns
+    Clock Pessimism Removal (CPR):    0.185ns
+  Clock Uncertainty:      0.160ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.312ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      3.066ns (routing 1.584ns, distribution 1.482ns)
+  Clock Net Delay (Destination): 2.654ns (routing 1.450ns, distribution 1.204ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.066     3.333    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X22Y105        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y105        FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.114     3.447 f  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/Q
+                         net (fo=6, routed)           0.606     4.053    camera_bd_i/alarm_core_0/inst/u_eng/lhs[4]
+    SLICE_X26Y102        LUT1 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.188     4.241 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36/O
+                         net (fo=1, routed)           0.200     4.441    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36_n_0
+    SLICE_X23Y102        CARRY8 (Prop_CARRY8_SLICEL_CI_O[5])
+                                                      0.319     4.760 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9/O[5]
+                         net (fo=2, routed)           0.655     5.415    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9_n_10
+    SLICE_X22Y102        LUT2 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.137     5.552 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19/O
+                         net (fo=1, routed)           0.012     5.564    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19_n_0
+    SLICE_X22Y102        CARRY8 (Prop_CARRY8_SLICEL_S[6]_CO[7])
+                                                      0.171     5.735 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3/CO[7]
+                         net (fo=1, routed)           0.030     5.765    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3_n_0
+    SLICE_X22Y103        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     5.830 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2/CO[7]
+                         net (fo=1, routed)           0.030     5.860    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2_n_0
+    SLICE_X22Y104        CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.093     5.953 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_1/O[2]
+                         net (fo=1, routed)           0.415     6.368    camera_bd_i/alarm_core_0/inst/u_eng/rhs/A[18]
+    DSP48E2_X5Y42        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_A[18]_A2_DATA[18])
+                                                      0.258     6.626 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA_INST/A2_DATA[18]
+                         net (fo=1, routed)           0.000     6.626    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA.A2_DATA<18>
+    DSP48E2_X5Y42        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_A2_DATA[18]_A2A1[18])
+                                                      0.114     6.740 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA_INST/A2A1[18]
+                         net (fo=1, routed)           0.000     6.740    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA.A2A1<18>
+    DSP48E2_X5Y42        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_A2A1[18]_U[21])
+                                                      0.700     7.440 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER_INST/U[21]
+                         net (fo=1, routed)           0.000     7.440    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER.U<21>
+    DSP48E2_X5Y42        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_U[21]_U_DATA[21])
+                                                      0.067     7.507 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA_INST/U_DATA[21]
+                         net (fo=1, routed)           0.000     7.507    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA.U_DATA<21>
+    DSP48E2_X5Y42        DSP_ALU (Prop_DSP_ALU_DSP48E2_U_DATA[21]_ALU_OUT[21])
+                                                      0.727     8.234 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU_INST/ALU_OUT[21]
+                         net (fo=1, routed)           0.000     8.234    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU.ALU_OUT<21>
+    DSP48E2_X5Y42        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[21]_P[21])
+                                                      0.146     8.380 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_OUTPUT_INST/P[21]
+                         net (fo=2, routed)           0.364     8.744    camera_bd_i/alarm_core_0/inst/u_eng/rhs_n_84
+    SLICE_X22Y108        LUT4 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.224     8.968 r  camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27/O
+                         net (fo=1, routed)           0.013     8.981    camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27_n_0
+    SLICE_X22Y108        CARRY8 (Prop_CARRY8_SLICEL_S[1]_CO[2])
+                                                      0.145     9.126 f  camera_bd_i/alarm_core_0/inst/u_eng/tm_reg[0][3]_i_10/CO[2]
+                         net (fo=5, routed)           0.411     9.537    camera_bd_i/alarm_core_0/inst/u_eng/iou_ok0898_in
+    SLICE_X22Y130        LUT5 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.082     9.619 r  camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2/O
+                         net (fo=6, routed)           0.244     9.863    camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2_n_0
+    SLICE_X21Y132        LUT2 (Prop_B6LUT_SLICEM_I1_O)
+                                                      0.082     9.945 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[1][7]_i_6/O
+                         net (fo=95, routed)          1.344    11.289    camera_bd_i/alarm_core_0/inst/u_eng/ti_reg[3]_0
+    SLICE_X30Y152        LUT3 (Prop_H6LUT_SLICEL_I2_O)
+                                                      0.083    11.372 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3/O
+                         net (fo=1, routed)           0.046    11.418    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3_n_0
+    SLICE_X30Y152        LUT6 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.057    11.475 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_2/O
+                         net (fo=2, routed)           0.165    11.640    camera_bd_i/alarm_core_0/inst/u_eng/free_i_reg[3]_7
+    SLICE_X31Y151        LUT6 (Prop_H6LUT_SLICEM_I3_O)
+                                                      0.154    11.794 r  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1/O
+                         net (fo=8, routed)           0.356    12.150    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1_n_0
+    SLICE_X31Y148        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][1]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                     10.000    10.000 r  
+    PS8_X0Y0             PS8                          0.000    10.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181    10.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035    10.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.654    12.870    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X31Y148        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][1]/C
+                         clock pessimism              0.185    13.055    
+                         clock uncertainty           -0.160    12.895    
+    SLICE_X31Y148        FDRE (Setup_EFF2_SLICEM_C_CE)
+                                                     -0.080    12.815    camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][1]
+  -------------------------------------------------------------------
+                         required time                         12.815    
+                         arrival time                         -12.150    
+  -------------------------------------------------------------------
+                         slack                                  0.665    
+
+Slack (MET) :             0.665ns  (required time - arrival time)
+  Source:                 camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][4]/CE
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_pl_0 rise@10.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        8.817ns  (logic 3.926ns (44.528%)  route 4.891ns (55.472%))
+  Logic Levels:           19  (CARRY8=5 DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2 LUT3=1 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.278ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.870ns = ( 12.870 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.333ns
+    Clock Pessimism Removal (CPR):    0.185ns
+  Clock Uncertainty:      0.160ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.312ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      3.066ns (routing 1.584ns, distribution 1.482ns)
+  Clock Net Delay (Destination): 2.654ns (routing 1.450ns, distribution 1.204ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.066     3.333    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X22Y105        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y105        FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.114     3.447 f  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/Q
+                         net (fo=6, routed)           0.606     4.053    camera_bd_i/alarm_core_0/inst/u_eng/lhs[4]
+    SLICE_X26Y102        LUT1 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.188     4.241 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36/O
+                         net (fo=1, routed)           0.200     4.441    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36_n_0
+    SLICE_X23Y102        CARRY8 (Prop_CARRY8_SLICEL_CI_O[5])
+                                                      0.319     4.760 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9/O[5]
+                         net (fo=2, routed)           0.655     5.415    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9_n_10
+    SLICE_X22Y102        LUT2 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.137     5.552 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19/O
+                         net (fo=1, routed)           0.012     5.564    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19_n_0
+    SLICE_X22Y102        CARRY8 (Prop_CARRY8_SLICEL_S[6]_CO[7])
+                                                      0.171     5.735 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3/CO[7]
+                         net (fo=1, routed)           0.030     5.765    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3_n_0
+    SLICE_X22Y103        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     5.830 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2/CO[7]
+                         net (fo=1, routed)           0.030     5.860    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2_n_0
+    SLICE_X22Y104        CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.093     5.953 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_1/O[2]
+                         net (fo=1, routed)           0.415     6.368    camera_bd_i/alarm_core_0/inst/u_eng/rhs/A[18]
+    DSP48E2_X5Y42        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_A[18]_A2_DATA[18])
+                                                      0.258     6.626 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA_INST/A2_DATA[18]
+                         net (fo=1, routed)           0.000     6.626    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA.A2_DATA<18>
+    DSP48E2_X5Y42        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_A2_DATA[18]_A2A1[18])
+                                                      0.114     6.740 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA_INST/A2A1[18]
+                         net (fo=1, routed)           0.000     6.740    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA.A2A1<18>
+    DSP48E2_X5Y42        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_A2A1[18]_U[21])
+                                                      0.700     7.440 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER_INST/U[21]
+                         net (fo=1, routed)           0.000     7.440    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER.U<21>
+    DSP48E2_X5Y42        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_U[21]_U_DATA[21])
+                                                      0.067     7.507 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA_INST/U_DATA[21]
+                         net (fo=1, routed)           0.000     7.507    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA.U_DATA<21>
+    DSP48E2_X5Y42        DSP_ALU (Prop_DSP_ALU_DSP48E2_U_DATA[21]_ALU_OUT[21])
+                                                      0.727     8.234 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU_INST/ALU_OUT[21]
+                         net (fo=1, routed)           0.000     8.234    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU.ALU_OUT<21>
+    DSP48E2_X5Y42        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[21]_P[21])
+                                                      0.146     8.380 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_OUTPUT_INST/P[21]
+                         net (fo=2, routed)           0.364     8.744    camera_bd_i/alarm_core_0/inst/u_eng/rhs_n_84
+    SLICE_X22Y108        LUT4 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.224     8.968 r  camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27/O
+                         net (fo=1, routed)           0.013     8.981    camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27_n_0
+    SLICE_X22Y108        CARRY8 (Prop_CARRY8_SLICEL_S[1]_CO[2])
+                                                      0.145     9.126 f  camera_bd_i/alarm_core_0/inst/u_eng/tm_reg[0][3]_i_10/CO[2]
+                         net (fo=5, routed)           0.411     9.537    camera_bd_i/alarm_core_0/inst/u_eng/iou_ok0898_in
+    SLICE_X22Y130        LUT5 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.082     9.619 r  camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2/O
+                         net (fo=6, routed)           0.244     9.863    camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2_n_0
+    SLICE_X21Y132        LUT2 (Prop_B6LUT_SLICEM_I1_O)
+                                                      0.082     9.945 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[1][7]_i_6/O
+                         net (fo=95, routed)          1.344    11.289    camera_bd_i/alarm_core_0/inst/u_eng/ti_reg[3]_0
+    SLICE_X30Y152        LUT3 (Prop_H6LUT_SLICEL_I2_O)
+                                                      0.083    11.372 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3/O
+                         net (fo=1, routed)           0.046    11.418    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3_n_0
+    SLICE_X30Y152        LUT6 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.057    11.475 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_2/O
+                         net (fo=2, routed)           0.165    11.640    camera_bd_i/alarm_core_0/inst/u_eng/free_i_reg[3]_7
+    SLICE_X31Y151        LUT6 (Prop_H6LUT_SLICEM_I3_O)
+                                                      0.154    11.794 r  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1/O
+                         net (fo=8, routed)           0.356    12.150    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1_n_0
+    SLICE_X31Y148        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][4]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                     10.000    10.000 r  
+    PS8_X0Y0             PS8                          0.000    10.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181    10.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035    10.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.654    12.870    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X31Y148        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][4]/C
+                         clock pessimism              0.185    13.055    
+                         clock uncertainty           -0.160    12.895    
+    SLICE_X31Y148        FDRE (Setup_FFF2_SLICEM_C_CE)
+                                                     -0.080    12.815    camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][4]
+  -------------------------------------------------------------------
+                         required time                         12.815    
+                         arrival time                         -12.150    
+  -------------------------------------------------------------------
+                         slack                                  0.665    
+
+Slack (MET) :             0.665ns  (required time - arrival time)
+  Source:                 camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][7]/CE
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_pl_0 rise@10.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        8.817ns  (logic 3.926ns (44.528%)  route 4.891ns (55.472%))
+  Logic Levels:           19  (CARRY8=5 DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2 LUT3=1 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.278ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.870ns = ( 12.870 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.333ns
+    Clock Pessimism Removal (CPR):    0.185ns
+  Clock Uncertainty:      0.160ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.312ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      3.066ns (routing 1.584ns, distribution 1.482ns)
+  Clock Net Delay (Destination): 2.654ns (routing 1.450ns, distribution 1.204ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.066     3.333    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X22Y105        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y105        FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.114     3.447 f  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/Q
+                         net (fo=6, routed)           0.606     4.053    camera_bd_i/alarm_core_0/inst/u_eng/lhs[4]
+    SLICE_X26Y102        LUT1 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.188     4.241 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36/O
+                         net (fo=1, routed)           0.200     4.441    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36_n_0
+    SLICE_X23Y102        CARRY8 (Prop_CARRY8_SLICEL_CI_O[5])
+                                                      0.319     4.760 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9/O[5]
+                         net (fo=2, routed)           0.655     5.415    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9_n_10
+    SLICE_X22Y102        LUT2 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.137     5.552 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19/O
+                         net (fo=1, routed)           0.012     5.564    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19_n_0
+    SLICE_X22Y102        CARRY8 (Prop_CARRY8_SLICEL_S[6]_CO[7])
+                                                      0.171     5.735 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3/CO[7]
+                         net (fo=1, routed)           0.030     5.765    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3_n_0
+    SLICE_X22Y103        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     5.830 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2/CO[7]
+                         net (fo=1, routed)           0.030     5.860    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2_n_0
+    SLICE_X22Y104        CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.093     5.953 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_1/O[2]
+                         net (fo=1, routed)           0.415     6.368    camera_bd_i/alarm_core_0/inst/u_eng/rhs/A[18]
+    DSP48E2_X5Y42        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_A[18]_A2_DATA[18])
+                                                      0.258     6.626 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA_INST/A2_DATA[18]
+                         net (fo=1, routed)           0.000     6.626    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA.A2_DATA<18>
+    DSP48E2_X5Y42        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_A2_DATA[18]_A2A1[18])
+                                                      0.114     6.740 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA_INST/A2A1[18]
+                         net (fo=1, routed)           0.000     6.740    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA.A2A1<18>
+    DSP48E2_X5Y42        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_A2A1[18]_U[21])
+                                                      0.700     7.440 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER_INST/U[21]
+                         net (fo=1, routed)           0.000     7.440    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER.U<21>
+    DSP48E2_X5Y42        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_U[21]_U_DATA[21])
+                                                      0.067     7.507 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA_INST/U_DATA[21]
+                         net (fo=1, routed)           0.000     7.507    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA.U_DATA<21>
+    DSP48E2_X5Y42        DSP_ALU (Prop_DSP_ALU_DSP48E2_U_DATA[21]_ALU_OUT[21])
+                                                      0.727     8.234 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU_INST/ALU_OUT[21]
+                         net (fo=1, routed)           0.000     8.234    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU.ALU_OUT<21>
+    DSP48E2_X5Y42        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[21]_P[21])
+                                                      0.146     8.380 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_OUTPUT_INST/P[21]
+                         net (fo=2, routed)           0.364     8.744    camera_bd_i/alarm_core_0/inst/u_eng/rhs_n_84
+    SLICE_X22Y108        LUT4 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.224     8.968 r  camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27/O
+                         net (fo=1, routed)           0.013     8.981    camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27_n_0
+    SLICE_X22Y108        CARRY8 (Prop_CARRY8_SLICEL_S[1]_CO[2])
+                                                      0.145     9.126 f  camera_bd_i/alarm_core_0/inst/u_eng/tm_reg[0][3]_i_10/CO[2]
+                         net (fo=5, routed)           0.411     9.537    camera_bd_i/alarm_core_0/inst/u_eng/iou_ok0898_in
+    SLICE_X22Y130        LUT5 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.082     9.619 r  camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2/O
+                         net (fo=6, routed)           0.244     9.863    camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2_n_0
+    SLICE_X21Y132        LUT2 (Prop_B6LUT_SLICEM_I1_O)
+                                                      0.082     9.945 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[1][7]_i_6/O
+                         net (fo=95, routed)          1.344    11.289    camera_bd_i/alarm_core_0/inst/u_eng/ti_reg[3]_0
+    SLICE_X30Y152        LUT3 (Prop_H6LUT_SLICEL_I2_O)
+                                                      0.083    11.372 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3/O
+                         net (fo=1, routed)           0.046    11.418    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3_n_0
+    SLICE_X30Y152        LUT6 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.057    11.475 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_2/O
+                         net (fo=2, routed)           0.165    11.640    camera_bd_i/alarm_core_0/inst/u_eng/free_i_reg[3]_7
+    SLICE_X31Y151        LUT6 (Prop_H6LUT_SLICEM_I3_O)
+                                                      0.154    11.794 r  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1/O
+                         net (fo=8, routed)           0.356    12.150    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1_n_0
+    SLICE_X31Y148        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][7]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                     10.000    10.000 r  
+    PS8_X0Y0             PS8                          0.000    10.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181    10.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035    10.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.654    12.870    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X31Y148        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][7]/C
+                         clock pessimism              0.185    13.055    
+                         clock uncertainty           -0.160    12.895    
+    SLICE_X31Y148        FDRE (Setup_GFF2_SLICEM_C_CE)
+                                                     -0.080    12.815    camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][7]
+  -------------------------------------------------------------------
+                         required time                         12.815    
+                         arrival time                         -12.150    
+  -------------------------------------------------------------------
+                         slack                                  0.665    
+
+Slack (MET) :             0.666ns  (required time - arrival time)
+  Source:                 camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][0]/CE
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_pl_0 rise@10.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        8.815ns  (logic 3.926ns (44.538%)  route 4.889ns (55.462%))
+  Logic Levels:           19  (CARRY8=5 DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2 LUT3=1 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.278ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.870ns = ( 12.870 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.333ns
+    Clock Pessimism Removal (CPR):    0.185ns
+  Clock Uncertainty:      0.160ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.312ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      3.066ns (routing 1.584ns, distribution 1.482ns)
+  Clock Net Delay (Destination): 2.654ns (routing 1.450ns, distribution 1.204ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.066     3.333    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X22Y105        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y105        FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.114     3.447 f  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/Q
+                         net (fo=6, routed)           0.606     4.053    camera_bd_i/alarm_core_0/inst/u_eng/lhs[4]
+    SLICE_X26Y102        LUT1 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.188     4.241 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36/O
+                         net (fo=1, routed)           0.200     4.441    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36_n_0
+    SLICE_X23Y102        CARRY8 (Prop_CARRY8_SLICEL_CI_O[5])
+                                                      0.319     4.760 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9/O[5]
+                         net (fo=2, routed)           0.655     5.415    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9_n_10
+    SLICE_X22Y102        LUT2 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.137     5.552 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19/O
+                         net (fo=1, routed)           0.012     5.564    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19_n_0
+    SLICE_X22Y102        CARRY8 (Prop_CARRY8_SLICEL_S[6]_CO[7])
+                                                      0.171     5.735 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3/CO[7]
+                         net (fo=1, routed)           0.030     5.765    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3_n_0
+    SLICE_X22Y103        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     5.830 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2/CO[7]
+                         net (fo=1, routed)           0.030     5.860    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2_n_0
+    SLICE_X22Y104        CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.093     5.953 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_1/O[2]
+                         net (fo=1, routed)           0.415     6.368    camera_bd_i/alarm_core_0/inst/u_eng/rhs/A[18]
+    DSP48E2_X5Y42        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_A[18]_A2_DATA[18])
+                                                      0.258     6.626 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA_INST/A2_DATA[18]
+                         net (fo=1, routed)           0.000     6.626    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA.A2_DATA<18>
+    DSP48E2_X5Y42        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_A2_DATA[18]_A2A1[18])
+                                                      0.114     6.740 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA_INST/A2A1[18]
+                         net (fo=1, routed)           0.000     6.740    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA.A2A1<18>
+    DSP48E2_X5Y42        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_A2A1[18]_U[21])
+                                                      0.700     7.440 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER_INST/U[21]
+                         net (fo=1, routed)           0.000     7.440    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER.U<21>
+    DSP48E2_X5Y42        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_U[21]_U_DATA[21])
+                                                      0.067     7.507 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA_INST/U_DATA[21]
+                         net (fo=1, routed)           0.000     7.507    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA.U_DATA<21>
+    DSP48E2_X5Y42        DSP_ALU (Prop_DSP_ALU_DSP48E2_U_DATA[21]_ALU_OUT[21])
+                                                      0.727     8.234 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU_INST/ALU_OUT[21]
+                         net (fo=1, routed)           0.000     8.234    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU.ALU_OUT<21>
+    DSP48E2_X5Y42        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[21]_P[21])
+                                                      0.146     8.380 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_OUTPUT_INST/P[21]
+                         net (fo=2, routed)           0.364     8.744    camera_bd_i/alarm_core_0/inst/u_eng/rhs_n_84
+    SLICE_X22Y108        LUT4 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.224     8.968 r  camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27/O
+                         net (fo=1, routed)           0.013     8.981    camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27_n_0
+    SLICE_X22Y108        CARRY8 (Prop_CARRY8_SLICEL_S[1]_CO[2])
+                                                      0.145     9.126 f  camera_bd_i/alarm_core_0/inst/u_eng/tm_reg[0][3]_i_10/CO[2]
+                         net (fo=5, routed)           0.411     9.537    camera_bd_i/alarm_core_0/inst/u_eng/iou_ok0898_in
+    SLICE_X22Y130        LUT5 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.082     9.619 r  camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2/O
+                         net (fo=6, routed)           0.244     9.863    camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2_n_0
+    SLICE_X21Y132        LUT2 (Prop_B6LUT_SLICEM_I1_O)
+                                                      0.082     9.945 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[1][7]_i_6/O
+                         net (fo=95, routed)          1.344    11.289    camera_bd_i/alarm_core_0/inst/u_eng/ti_reg[3]_0
+    SLICE_X30Y152        LUT3 (Prop_H6LUT_SLICEL_I2_O)
+                                                      0.083    11.372 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3/O
+                         net (fo=1, routed)           0.046    11.418    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3_n_0
+    SLICE_X30Y152        LUT6 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.057    11.475 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_2/O
+                         net (fo=2, routed)           0.165    11.640    camera_bd_i/alarm_core_0/inst/u_eng/free_i_reg[3]_7
+    SLICE_X31Y151        LUT6 (Prop_H6LUT_SLICEM_I3_O)
+                                                      0.154    11.794 r  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1/O
+                         net (fo=8, routed)           0.354    12.148    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1_n_0
+    SLICE_X31Y148        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][0]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                     10.000    10.000 r  
+    PS8_X0Y0             PS8                          0.000    10.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181    10.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035    10.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.654    12.870    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X31Y148        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][0]/C
+                         clock pessimism              0.185    13.055    
+                         clock uncertainty           -0.160    12.895    
+    SLICE_X31Y148        FDRE (Setup_EFF_SLICEM_C_CE)
+                                                     -0.081    12.814    camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][0]
+  -------------------------------------------------------------------
+                         required time                         12.814    
+                         arrival time                         -12.148    
+  -------------------------------------------------------------------
+                         slack                                  0.666    
+
+Slack (MET) :             0.666ns  (required time - arrival time)
+  Source:                 camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][2]/CE
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_pl_0 rise@10.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        8.815ns  (logic 3.926ns (44.538%)  route 4.889ns (55.462%))
+  Logic Levels:           19  (CARRY8=5 DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2 LUT3=1 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.278ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.870ns = ( 12.870 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.333ns
+    Clock Pessimism Removal (CPR):    0.185ns
+  Clock Uncertainty:      0.160ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.312ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      3.066ns (routing 1.584ns, distribution 1.482ns)
+  Clock Net Delay (Destination): 2.654ns (routing 1.450ns, distribution 1.204ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.066     3.333    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X22Y105        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y105        FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.114     3.447 f  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/Q
+                         net (fo=6, routed)           0.606     4.053    camera_bd_i/alarm_core_0/inst/u_eng/lhs[4]
+    SLICE_X26Y102        LUT1 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.188     4.241 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36/O
+                         net (fo=1, routed)           0.200     4.441    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36_n_0
+    SLICE_X23Y102        CARRY8 (Prop_CARRY8_SLICEL_CI_O[5])
+                                                      0.319     4.760 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9/O[5]
+                         net (fo=2, routed)           0.655     5.415    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9_n_10
+    SLICE_X22Y102        LUT2 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.137     5.552 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19/O
+                         net (fo=1, routed)           0.012     5.564    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19_n_0
+    SLICE_X22Y102        CARRY8 (Prop_CARRY8_SLICEL_S[6]_CO[7])
+                                                      0.171     5.735 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3/CO[7]
+                         net (fo=1, routed)           0.030     5.765    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3_n_0
+    SLICE_X22Y103        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     5.830 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2/CO[7]
+                         net (fo=1, routed)           0.030     5.860    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2_n_0
+    SLICE_X22Y104        CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.093     5.953 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_1/O[2]
+                         net (fo=1, routed)           0.415     6.368    camera_bd_i/alarm_core_0/inst/u_eng/rhs/A[18]
+    DSP48E2_X5Y42        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_A[18]_A2_DATA[18])
+                                                      0.258     6.626 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA_INST/A2_DATA[18]
+                         net (fo=1, routed)           0.000     6.626    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA.A2_DATA<18>
+    DSP48E2_X5Y42        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_A2_DATA[18]_A2A1[18])
+                                                      0.114     6.740 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA_INST/A2A1[18]
+                         net (fo=1, routed)           0.000     6.740    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA.A2A1<18>
+    DSP48E2_X5Y42        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_A2A1[18]_U[21])
+                                                      0.700     7.440 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER_INST/U[21]
+                         net (fo=1, routed)           0.000     7.440    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER.U<21>
+    DSP48E2_X5Y42        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_U[21]_U_DATA[21])
+                                                      0.067     7.507 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA_INST/U_DATA[21]
+                         net (fo=1, routed)           0.000     7.507    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA.U_DATA<21>
+    DSP48E2_X5Y42        DSP_ALU (Prop_DSP_ALU_DSP48E2_U_DATA[21]_ALU_OUT[21])
+                                                      0.727     8.234 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU_INST/ALU_OUT[21]
+                         net (fo=1, routed)           0.000     8.234    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU.ALU_OUT<21>
+    DSP48E2_X5Y42        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[21]_P[21])
+                                                      0.146     8.380 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_OUTPUT_INST/P[21]
+                         net (fo=2, routed)           0.364     8.744    camera_bd_i/alarm_core_0/inst/u_eng/rhs_n_84
+    SLICE_X22Y108        LUT4 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.224     8.968 r  camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27/O
+                         net (fo=1, routed)           0.013     8.981    camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27_n_0
+    SLICE_X22Y108        CARRY8 (Prop_CARRY8_SLICEL_S[1]_CO[2])
+                                                      0.145     9.126 f  camera_bd_i/alarm_core_0/inst/u_eng/tm_reg[0][3]_i_10/CO[2]
+                         net (fo=5, routed)           0.411     9.537    camera_bd_i/alarm_core_0/inst/u_eng/iou_ok0898_in
+    SLICE_X22Y130        LUT5 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.082     9.619 r  camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2/O
+                         net (fo=6, routed)           0.244     9.863    camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2_n_0
+    SLICE_X21Y132        LUT2 (Prop_B6LUT_SLICEM_I1_O)
+                                                      0.082     9.945 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[1][7]_i_6/O
+                         net (fo=95, routed)          1.344    11.289    camera_bd_i/alarm_core_0/inst/u_eng/ti_reg[3]_0
+    SLICE_X30Y152        LUT3 (Prop_H6LUT_SLICEL_I2_O)
+                                                      0.083    11.372 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3/O
+                         net (fo=1, routed)           0.046    11.418    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3_n_0
+    SLICE_X30Y152        LUT6 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.057    11.475 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_2/O
+                         net (fo=2, routed)           0.165    11.640    camera_bd_i/alarm_core_0/inst/u_eng/free_i_reg[3]_7
+    SLICE_X31Y151        LUT6 (Prop_H6LUT_SLICEM_I3_O)
+                                                      0.154    11.794 r  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1/O
+                         net (fo=8, routed)           0.354    12.148    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1_n_0
+    SLICE_X31Y148        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][2]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                     10.000    10.000 r  
+    PS8_X0Y0             PS8                          0.000    10.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181    10.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035    10.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.654    12.870    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X31Y148        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][2]/C
+                         clock pessimism              0.185    13.055    
+                         clock uncertainty           -0.160    12.895    
+    SLICE_X31Y148        FDRE (Setup_FFF_SLICEM_C_CE)
+                                                     -0.081    12.814    camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][2]
+  -------------------------------------------------------------------
+                         required time                         12.814    
+                         arrival time                         -12.148    
+  -------------------------------------------------------------------
+                         slack                                  0.666    
+
+Slack (MET) :             0.666ns  (required time - arrival time)
+  Source:                 camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][5]/CE
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_pl_0 rise@10.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        8.815ns  (logic 3.926ns (44.538%)  route 4.889ns (55.462%))
+  Logic Levels:           19  (CARRY8=5 DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2 LUT3=1 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.278ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.870ns = ( 12.870 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.333ns
+    Clock Pessimism Removal (CPR):    0.185ns
+  Clock Uncertainty:      0.160ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.312ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      3.066ns (routing 1.584ns, distribution 1.482ns)
+  Clock Net Delay (Destination): 2.654ns (routing 1.450ns, distribution 1.204ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.066     3.333    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X22Y105        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y105        FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.114     3.447 f  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/Q
+                         net (fo=6, routed)           0.606     4.053    camera_bd_i/alarm_core_0/inst/u_eng/lhs[4]
+    SLICE_X26Y102        LUT1 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.188     4.241 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36/O
+                         net (fo=1, routed)           0.200     4.441    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36_n_0
+    SLICE_X23Y102        CARRY8 (Prop_CARRY8_SLICEL_CI_O[5])
+                                                      0.319     4.760 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9/O[5]
+                         net (fo=2, routed)           0.655     5.415    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9_n_10
+    SLICE_X22Y102        LUT2 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.137     5.552 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19/O
+                         net (fo=1, routed)           0.012     5.564    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19_n_0
+    SLICE_X22Y102        CARRY8 (Prop_CARRY8_SLICEL_S[6]_CO[7])
+                                                      0.171     5.735 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3/CO[7]
+                         net (fo=1, routed)           0.030     5.765    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3_n_0
+    SLICE_X22Y103        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     5.830 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2/CO[7]
+                         net (fo=1, routed)           0.030     5.860    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2_n_0
+    SLICE_X22Y104        CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.093     5.953 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_1/O[2]
+                         net (fo=1, routed)           0.415     6.368    camera_bd_i/alarm_core_0/inst/u_eng/rhs/A[18]
+    DSP48E2_X5Y42        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_A[18]_A2_DATA[18])
+                                                      0.258     6.626 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA_INST/A2_DATA[18]
+                         net (fo=1, routed)           0.000     6.626    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA.A2_DATA<18>
+    DSP48E2_X5Y42        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_A2_DATA[18]_A2A1[18])
+                                                      0.114     6.740 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA_INST/A2A1[18]
+                         net (fo=1, routed)           0.000     6.740    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA.A2A1<18>
+    DSP48E2_X5Y42        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_A2A1[18]_U[21])
+                                                      0.700     7.440 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER_INST/U[21]
+                         net (fo=1, routed)           0.000     7.440    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER.U<21>
+    DSP48E2_X5Y42        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_U[21]_U_DATA[21])
+                                                      0.067     7.507 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA_INST/U_DATA[21]
+                         net (fo=1, routed)           0.000     7.507    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA.U_DATA<21>
+    DSP48E2_X5Y42        DSP_ALU (Prop_DSP_ALU_DSP48E2_U_DATA[21]_ALU_OUT[21])
+                                                      0.727     8.234 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU_INST/ALU_OUT[21]
+                         net (fo=1, routed)           0.000     8.234    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU.ALU_OUT<21>
+    DSP48E2_X5Y42        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[21]_P[21])
+                                                      0.146     8.380 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_OUTPUT_INST/P[21]
+                         net (fo=2, routed)           0.364     8.744    camera_bd_i/alarm_core_0/inst/u_eng/rhs_n_84
+    SLICE_X22Y108        LUT4 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.224     8.968 r  camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27/O
+                         net (fo=1, routed)           0.013     8.981    camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27_n_0
+    SLICE_X22Y108        CARRY8 (Prop_CARRY8_SLICEL_S[1]_CO[2])
+                                                      0.145     9.126 f  camera_bd_i/alarm_core_0/inst/u_eng/tm_reg[0][3]_i_10/CO[2]
+                         net (fo=5, routed)           0.411     9.537    camera_bd_i/alarm_core_0/inst/u_eng/iou_ok0898_in
+    SLICE_X22Y130        LUT5 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.082     9.619 r  camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2/O
+                         net (fo=6, routed)           0.244     9.863    camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2_n_0
+    SLICE_X21Y132        LUT2 (Prop_B6LUT_SLICEM_I1_O)
+                                                      0.082     9.945 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[1][7]_i_6/O
+                         net (fo=95, routed)          1.344    11.289    camera_bd_i/alarm_core_0/inst/u_eng/ti_reg[3]_0
+    SLICE_X30Y152        LUT3 (Prop_H6LUT_SLICEL_I2_O)
+                                                      0.083    11.372 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3/O
+                         net (fo=1, routed)           0.046    11.418    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3_n_0
+    SLICE_X30Y152        LUT6 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.057    11.475 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_2/O
+                         net (fo=2, routed)           0.165    11.640    camera_bd_i/alarm_core_0/inst/u_eng/free_i_reg[3]_7
+    SLICE_X31Y151        LUT6 (Prop_H6LUT_SLICEM_I3_O)
+                                                      0.154    11.794 r  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1/O
+                         net (fo=8, routed)           0.354    12.148    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1_n_0
+    SLICE_X31Y148        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][5]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                     10.000    10.000 r  
+    PS8_X0Y0             PS8                          0.000    10.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181    10.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035    10.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.654    12.870    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X31Y148        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][5]/C
+                         clock pessimism              0.185    13.055    
+                         clock uncertainty           -0.160    12.895    
+    SLICE_X31Y148        FDRE (Setup_GFF_SLICEM_C_CE)
+                                                     -0.081    12.814    camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][5]
+  -------------------------------------------------------------------
+                         required time                         12.814    
+                         arrival time                         -12.148    
+  -------------------------------------------------------------------
+                         slack                                  0.666    
+
+Slack (MET) :             0.709ns  (required time - arrival time)
+  Source:                 camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][3]/CE
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_pl_0 rise@10.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        8.784ns  (logic 3.926ns (44.695%)  route 4.858ns (55.305%))
+  Logic Levels:           19  (CARRY8=5 DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2 LUT3=1 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.268ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.880ns = ( 12.880 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.333ns
+    Clock Pessimism Removal (CPR):    0.185ns
+  Clock Uncertainty:      0.160ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.312ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      3.066ns (routing 1.584ns, distribution 1.482ns)
+  Clock Net Delay (Destination): 2.664ns (routing 1.450ns, distribution 1.214ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.066     3.333    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X22Y105        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y105        FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.114     3.447 f  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/Q
+                         net (fo=6, routed)           0.606     4.053    camera_bd_i/alarm_core_0/inst/u_eng/lhs[4]
+    SLICE_X26Y102        LUT1 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.188     4.241 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36/O
+                         net (fo=1, routed)           0.200     4.441    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36_n_0
+    SLICE_X23Y102        CARRY8 (Prop_CARRY8_SLICEL_CI_O[5])
+                                                      0.319     4.760 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9/O[5]
+                         net (fo=2, routed)           0.655     5.415    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9_n_10
+    SLICE_X22Y102        LUT2 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.137     5.552 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19/O
+                         net (fo=1, routed)           0.012     5.564    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19_n_0
+    SLICE_X22Y102        CARRY8 (Prop_CARRY8_SLICEL_S[6]_CO[7])
+                                                      0.171     5.735 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3/CO[7]
+                         net (fo=1, routed)           0.030     5.765    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3_n_0
+    SLICE_X22Y103        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     5.830 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2/CO[7]
+                         net (fo=1, routed)           0.030     5.860    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2_n_0
+    SLICE_X22Y104        CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.093     5.953 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_1/O[2]
+                         net (fo=1, routed)           0.415     6.368    camera_bd_i/alarm_core_0/inst/u_eng/rhs/A[18]
+    DSP48E2_X5Y42        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_A[18]_A2_DATA[18])
+                                                      0.258     6.626 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA_INST/A2_DATA[18]
+                         net (fo=1, routed)           0.000     6.626    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA.A2_DATA<18>
+    DSP48E2_X5Y42        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_A2_DATA[18]_A2A1[18])
+                                                      0.114     6.740 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA_INST/A2A1[18]
+                         net (fo=1, routed)           0.000     6.740    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA.A2A1<18>
+    DSP48E2_X5Y42        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_A2A1[18]_U[21])
+                                                      0.700     7.440 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER_INST/U[21]
+                         net (fo=1, routed)           0.000     7.440    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER.U<21>
+    DSP48E2_X5Y42        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_U[21]_U_DATA[21])
+                                                      0.067     7.507 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA_INST/U_DATA[21]
+                         net (fo=1, routed)           0.000     7.507    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA.U_DATA<21>
+    DSP48E2_X5Y42        DSP_ALU (Prop_DSP_ALU_DSP48E2_U_DATA[21]_ALU_OUT[21])
+                                                      0.727     8.234 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU_INST/ALU_OUT[21]
+                         net (fo=1, routed)           0.000     8.234    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU.ALU_OUT<21>
+    DSP48E2_X5Y42        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[21]_P[21])
+                                                      0.146     8.380 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_OUTPUT_INST/P[21]
+                         net (fo=2, routed)           0.364     8.744    camera_bd_i/alarm_core_0/inst/u_eng/rhs_n_84
+    SLICE_X22Y108        LUT4 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.224     8.968 r  camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27/O
+                         net (fo=1, routed)           0.013     8.981    camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27_n_0
+    SLICE_X22Y108        CARRY8 (Prop_CARRY8_SLICEL_S[1]_CO[2])
+                                                      0.145     9.126 f  camera_bd_i/alarm_core_0/inst/u_eng/tm_reg[0][3]_i_10/CO[2]
+                         net (fo=5, routed)           0.411     9.537    camera_bd_i/alarm_core_0/inst/u_eng/iou_ok0898_in
+    SLICE_X22Y130        LUT5 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.082     9.619 r  camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2/O
+                         net (fo=6, routed)           0.244     9.863    camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2_n_0
+    SLICE_X21Y132        LUT2 (Prop_B6LUT_SLICEM_I1_O)
+                                                      0.082     9.945 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[1][7]_i_6/O
+                         net (fo=95, routed)          1.344    11.289    camera_bd_i/alarm_core_0/inst/u_eng/ti_reg[3]_0
+    SLICE_X30Y152        LUT3 (Prop_H6LUT_SLICEL_I2_O)
+                                                      0.083    11.372 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3/O
+                         net (fo=1, routed)           0.046    11.418    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3_n_0
+    SLICE_X30Y152        LUT6 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.057    11.475 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_2/O
+                         net (fo=2, routed)           0.165    11.640    camera_bd_i/alarm_core_0/inst/u_eng/free_i_reg[3]_7
+    SLICE_X31Y151        LUT6 (Prop_H6LUT_SLICEM_I3_O)
+                                                      0.154    11.794 r  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1/O
+                         net (fo=8, routed)           0.323    12.117    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1_n_0
+    SLICE_X30Y149        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][3]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                     10.000    10.000 r  
+    PS8_X0Y0             PS8                          0.000    10.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181    10.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035    10.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.664    12.880    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X30Y149        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][3]/C
+                         clock pessimism              0.185    13.065    
+                         clock uncertainty           -0.160    12.905    
+    SLICE_X30Y149        FDRE (Setup_EFF_SLICEL_C_CE)
+                                                     -0.079    12.826    camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][3]
+  -------------------------------------------------------------------
+                         required time                         12.826    
+                         arrival time                         -12.117    
+  -------------------------------------------------------------------
+                         slack                                  0.709    
+
+Slack (MET) :             0.776ns  (required time - arrival time)
+  Source:                 camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[7][5]/CE
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_pl_0 rise@10.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        8.723ns  (logic 3.796ns (43.515%)  route 4.927ns (56.485%))
+  Logic Levels:           18  (CARRY8=5 DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2 LUT4=2 LUT5=1 LUT6=1)
+  Clock Path Skew:        -0.260ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.887ns = ( 12.887 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.333ns
+    Clock Pessimism Removal (CPR):    0.185ns
+  Clock Uncertainty:      0.160ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.312ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      3.066ns (routing 1.584ns, distribution 1.482ns)
+  Clock Net Delay (Destination): 2.671ns (routing 1.450ns, distribution 1.221ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.066     3.333    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X22Y105        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y105        FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.114     3.447 f  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/Q
+                         net (fo=6, routed)           0.606     4.053    camera_bd_i/alarm_core_0/inst/u_eng/lhs[4]
+    SLICE_X26Y102        LUT1 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.188     4.241 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36/O
+                         net (fo=1, routed)           0.200     4.441    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36_n_0
+    SLICE_X23Y102        CARRY8 (Prop_CARRY8_SLICEL_CI_O[5])
+                                                      0.319     4.760 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9/O[5]
+                         net (fo=2, routed)           0.655     5.415    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9_n_10
+    SLICE_X22Y102        LUT2 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.137     5.552 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19/O
+                         net (fo=1, routed)           0.012     5.564    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19_n_0
+    SLICE_X22Y102        CARRY8 (Prop_CARRY8_SLICEL_S[6]_CO[7])
+                                                      0.171     5.735 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3/CO[7]
+                         net (fo=1, routed)           0.030     5.765    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3_n_0
+    SLICE_X22Y103        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     5.830 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2/CO[7]
+                         net (fo=1, routed)           0.030     5.860    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2_n_0
+    SLICE_X22Y104        CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.093     5.953 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_1/O[2]
+                         net (fo=1, routed)           0.415     6.368    camera_bd_i/alarm_core_0/inst/u_eng/rhs/A[18]
+    DSP48E2_X5Y42        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_A[18]_A2_DATA[18])
+                                                      0.258     6.626 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA_INST/A2_DATA[18]
+                         net (fo=1, routed)           0.000     6.626    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA.A2_DATA<18>
+    DSP48E2_X5Y42        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_A2_DATA[18]_A2A1[18])
+                                                      0.114     6.740 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA_INST/A2A1[18]
+                         net (fo=1, routed)           0.000     6.740    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA.A2A1<18>
+    DSP48E2_X5Y42        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_A2A1[18]_U[21])
+                                                      0.700     7.440 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER_INST/U[21]
+                         net (fo=1, routed)           0.000     7.440    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER.U<21>
+    DSP48E2_X5Y42        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_U[21]_U_DATA[21])
+                                                      0.067     7.507 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA_INST/U_DATA[21]
+                         net (fo=1, routed)           0.000     7.507    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA.U_DATA<21>
+    DSP48E2_X5Y42        DSP_ALU (Prop_DSP_ALU_DSP48E2_U_DATA[21]_ALU_OUT[21])
+                                                      0.727     8.234 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU_INST/ALU_OUT[21]
+                         net (fo=1, routed)           0.000     8.234    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU.ALU_OUT<21>
+    DSP48E2_X5Y42        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[21]_P[21])
+                                                      0.146     8.380 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_OUTPUT_INST/P[21]
+                         net (fo=2, routed)           0.364     8.744    camera_bd_i/alarm_core_0/inst/u_eng/rhs_n_84
+    SLICE_X22Y108        LUT4 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.224     8.968 r  camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27/O
+                         net (fo=1, routed)           0.013     8.981    camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27_n_0
+    SLICE_X22Y108        CARRY8 (Prop_CARRY8_SLICEL_S[1]_CO[2])
+                                                      0.145     9.126 f  camera_bd_i/alarm_core_0/inst/u_eng/tm_reg[0][3]_i_10/CO[2]
+                         net (fo=5, routed)           0.411     9.537    camera_bd_i/alarm_core_0/inst/u_eng/iou_ok0898_in
+    SLICE_X22Y130        LUT5 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.082     9.619 r  camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2/O
+                         net (fo=6, routed)           0.244     9.863    camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2_n_0
+    SLICE_X21Y132        LUT2 (Prop_B6LUT_SLICEM_I1_O)
+                                                      0.082     9.945 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[1][7]_i_6/O
+                         net (fo=95, routed)          1.032    10.976    camera_bd_i/alarm_core_0/inst/u_eng/ti_reg[3]_0
+    SLICE_X28Y149        LUT4 (Prop_B6LUT_SLICEM_I0_O)
+                                                      0.082    11.058 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[7][7]_i_2/O
+                         net (fo=3, routed)           0.444    11.502    camera_bd_i/alarm_core_0/inst/u_eng/have_free_reg_2
+    SLICE_X29Y141        LUT6 (Prop_G6LUT_SLICEM_I5_O)
+                                                      0.082    11.584 r  camera_bd_i/alarm_core_0/inst/u_eng/rh[7][7]_i_1/O
+                         net (fo=8, routed)           0.472    12.056    camera_bd_i/alarm_core_0/inst/u_eng/rh[7][7]_i_1_n_0
+    SLICE_X28Y133        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[7][5]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                     10.000    10.000 r  
+    PS8_X0Y0             PS8                          0.000    10.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181    10.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035    10.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.671    12.887    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X28Y133        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[7][5]/C
+                         clock pessimism              0.185    13.072    
+                         clock uncertainty           -0.160    12.912    
+    SLICE_X28Y133        FDRE (Setup_HFF2_SLICEM_C_CE)
+                                                     -0.080    12.832    camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[7][5]
+  -------------------------------------------------------------------
+                         required time                         12.832    
+                         arrival time                         -12.056    
+  -------------------------------------------------------------------
+                         slack                                  0.776    
+
+Slack (MET) :             0.781ns  (required time - arrival time)
+  Source:                 camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][6]/CE
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_pl_0 rise@10.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        8.702ns  (logic 3.926ns (45.116%)  route 4.776ns (54.884%))
+  Logic Levels:           19  (CARRY8=5 DSP_A_B_DATA=1 DSP_ALU=1 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=1 DSP_PREADD_DATA=1 LUT1=1 LUT2=2 LUT3=1 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.278ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.869ns = ( 12.869 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.333ns
+    Clock Pessimism Removal (CPR):    0.185ns
+  Clock Uncertainty:      0.160ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.312ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      3.066ns (routing 1.584ns, distribution 1.482ns)
+  Clock Net Delay (Destination): 2.653ns (routing 1.450ns, distribution 1.203ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.066     3.333    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X22Y105        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y105        FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.114     3.447 f  camera_bd_i/alarm_core_0/inst/u_eng/s2_inter_reg[0]/Q
+                         net (fo=6, routed)           0.606     4.053    camera_bd_i/alarm_core_0/inst/u_eng/lhs[4]
+    SLICE_X26Y102        LUT1 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.188     4.241 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36/O
+                         net (fo=1, routed)           0.200     4.441    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_36_n_0
+    SLICE_X23Y102        CARRY8 (Prop_CARRY8_SLICEL_CI_O[5])
+                                                      0.319     4.760 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9/O[5]
+                         net (fo=2, routed)           0.655     5.415    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_9_n_10
+    SLICE_X22Y102        LUT2 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.137     5.552 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19/O
+                         net (fo=1, routed)           0.012     5.564    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_19_n_0
+    SLICE_X22Y102        CARRY8 (Prop_CARRY8_SLICEL_S[6]_CO[7])
+                                                      0.171     5.735 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3/CO[7]
+                         net (fo=1, routed)           0.030     5.765    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_3_n_0
+    SLICE_X22Y103        CARRY8 (Prop_CARRY8_SLICEL_CI_CO[7])
+                                                      0.065     5.830 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2/CO[7]
+                         net (fo=1, routed)           0.030     5.860    camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_2_n_0
+    SLICE_X22Y104        CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.093     5.953 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs_i_1/O[2]
+                         net (fo=1, routed)           0.415     6.368    camera_bd_i/alarm_core_0/inst/u_eng/rhs/A[18]
+    DSP48E2_X5Y42        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_A[18]_A2_DATA[18])
+                                                      0.258     6.626 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA_INST/A2_DATA[18]
+                         net (fo=1, routed)           0.000     6.626    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_A_B_DATA.A2_DATA<18>
+    DSP48E2_X5Y42        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_A2_DATA[18]_A2A1[18])
+                                                      0.114     6.740 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA_INST/A2A1[18]
+                         net (fo=1, routed)           0.000     6.740    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_PREADD_DATA.A2A1<18>
+    DSP48E2_X5Y42        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_A2A1[18]_U[21])
+                                                      0.700     7.440 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER_INST/U[21]
+                         net (fo=1, routed)           0.000     7.440    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_MULTIPLIER.U<21>
+    DSP48E2_X5Y42        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_U[21]_U_DATA[21])
+                                                      0.067     7.507 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA_INST/U_DATA[21]
+                         net (fo=1, routed)           0.000     7.507    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_M_DATA.U_DATA<21>
+    DSP48E2_X5Y42        DSP_ALU (Prop_DSP_ALU_DSP48E2_U_DATA[21]_ALU_OUT[21])
+                                                      0.727     8.234 f  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU_INST/ALU_OUT[21]
+                         net (fo=1, routed)           0.000     8.234    camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_ALU.ALU_OUT<21>
+    DSP48E2_X5Y42        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[21]_P[21])
+                                                      0.146     8.380 r  camera_bd_i/alarm_core_0/inst/u_eng/rhs/DSP_OUTPUT_INST/P[21]
+                         net (fo=2, routed)           0.364     8.744    camera_bd_i/alarm_core_0/inst/u_eng/rhs_n_84
+    SLICE_X22Y108        LUT4 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.224     8.968 r  camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27/O
+                         net (fo=1, routed)           0.013     8.981    camera_bd_i/alarm_core_0/inst/u_eng/tm[0][3]_i_27_n_0
+    SLICE_X22Y108        CARRY8 (Prop_CARRY8_SLICEL_S[1]_CO[2])
+                                                      0.145     9.126 f  camera_bd_i/alarm_core_0/inst/u_eng/tm_reg[0][3]_i_10/CO[2]
+                         net (fo=5, routed)           0.411     9.537    camera_bd_i/alarm_core_0/inst/u_eng/iou_ok0898_in
+    SLICE_X22Y130        LUT5 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.082     9.619 r  camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2/O
+                         net (fo=6, routed)           0.244     9.863    camera_bd_i/alarm_core_0/inst/u_eng/rs[31]_i_2_n_0
+    SLICE_X21Y132        LUT2 (Prop_B6LUT_SLICEM_I1_O)
+                                                      0.082     9.945 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[1][7]_i_6/O
+                         net (fo=95, routed)          1.344    11.289    camera_bd_i/alarm_core_0/inst/u_eng/ti_reg[3]_0
+    SLICE_X30Y152        LUT3 (Prop_H6LUT_SLICEL_I2_O)
+                                                      0.083    11.372 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3/O
+                         net (fo=1, routed)           0.046    11.418    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_3_n_0
+    SLICE_X30Y152        LUT6 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.057    11.475 f  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_2/O
+                         net (fo=2, routed)           0.165    11.640    camera_bd_i/alarm_core_0/inst/u_eng/free_i_reg[3]_7
+    SLICE_X31Y151        LUT6 (Prop_H6LUT_SLICEM_I3_O)
+                                                      0.154    11.794 r  camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1/O
+                         net (fo=8, routed)           0.241    12.035    camera_bd_i/alarm_core_0/inst/u_eng/rh[26][7]_i_1_n_0
+    SLICE_X30Y151        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][6]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                     10.000    10.000 r  
+    PS8_X0Y0             PS8                          0.000    10.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181    10.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035    10.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.653    12.869    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X30Y151        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][6]/C
+                         clock pessimism              0.185    13.054    
+                         clock uncertainty           -0.160    12.894    
+    SLICE_X30Y151        FDRE (Setup_EFF_SLICEL_C_CE)
+                                                     -0.079    12.815    camera_bd_i/alarm_core_0/inst/u_eng/rh_reg[26][6]
+  -------------------------------------------------------------------
+                         required time                         12.815    
+                         arrival time                         -12.035    
+  -------------------------------------------------------------------
+                         slack                                  0.781    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.010ns  (arrival time - required time)
+  Source:                 camera_bd_i/smc_data/inst/s00_entry_pipeline/s00_si_converter/inst/converter.wrap_narrow_inst/w_shelf_reg[strb][11]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/smc_data/inst/s00_entry_pipeline/s00_si_converter/inst/converter.wrap_narrow_inst/w_accum_reg[strb][11]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_pl_0 rise@0.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        0.263ns  (logic 0.143ns (54.373%)  route 0.120ns (45.627%))
+  Logic Levels:           1  (LUT5=1)
+  Clock Path Skew:        0.153ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    3.401ns
+    Source Clock Delay      (SCD):    3.007ns
+    Clock Pessimism Removal (CPR):    0.240ns
+  Clock Net Delay (Source):      2.791ns (routing 1.450ns, distribution 1.341ns)
+  Clock Net Delay (Destination): 3.134ns (routing 1.584ns, distribution 1.550ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181     0.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     0.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.791     3.007    camera_bd_i/smc_data/inst/s00_entry_pipeline/s00_si_converter/inst/converter.wrap_narrow_inst/aclk
+    SLICE_X20Y64         FDRE                                         r  camera_bd_i/smc_data/inst/s00_entry_pipeline/s00_si_converter/inst/converter.wrap_narrow_inst/w_shelf_reg[strb][11]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X20Y64         FDRE (Prop_BFF_SLICEM_C_Q)
+                                                      0.111     3.118 r  camera_bd_i/smc_data/inst/s00_entry_pipeline/s00_si_converter/inst/converter.wrap_narrow_inst/w_shelf_reg[strb][11]/Q
+                         net (fo=1, routed)           0.075     3.193    camera_bd_i/smc_data/inst/s00_entry_pipeline/s00_si_converter/inst/converter.wrap_narrow_inst/w_shelf_reg[strb][11]
+    SLICE_X18Y64         LUT5 (Prop_C6LUT_SLICEM_I0_O)
+                                                      0.032     3.225 r  camera_bd_i/smc_data/inst/s00_entry_pipeline/s00_si_converter/inst/converter.wrap_narrow_inst/w_accum[strb][11]_i_2/O
+                         net (fo=1, routed)           0.045     3.270    camera_bd_i/smc_data/inst/s00_entry_pipeline/s00_si_converter/inst/converter.wrap_narrow_inst/w_accum[strb][11]_i_2_n_0
+    SLICE_X18Y64         FDRE                                         r  camera_bd_i/smc_data/inst/s00_entry_pipeline/s00_si_converter/inst/converter.wrap_narrow_inst/w_accum_reg[strb][11]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.134     3.401    camera_bd_i/smc_data/inst/s00_entry_pipeline/s00_si_converter/inst/converter.wrap_narrow_inst/aclk
+    SLICE_X18Y64         FDRE                                         r  camera_bd_i/smc_data/inst/s00_entry_pipeline/s00_si_converter/inst/converter.wrap_narrow_inst/w_accum_reg[strb][11]/C
+                         clock pessimism             -0.240     3.161    
+    SLICE_X18Y64         FDRE (Hold_CFF_SLICEM_C_D)
+                                                      0.100     3.261    camera_bd_i/smc_data/inst/s00_entry_pipeline/s00_si_converter/inst/converter.wrap_narrow_inst/w_accum_reg[strb][11]
+  -------------------------------------------------------------------
+                         required time                         -3.261    
+                         arrival time                           3.270    
+  -------------------------------------------------------------------
+                         slack                                  0.010    
+
+Slack (MET) :             0.010ns  (arrival time - required time)
+  Source:                 camera_bd_i/nanodet_0/inst/u_pw/d_g_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/nanodet_0/inst/u_pw/e1g_reg[2]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_pl_0 rise@0.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        0.207ns  (logic 0.113ns (54.589%)  route 0.094ns (45.411%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.095ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    3.302ns
+    Source Clock Delay      (SCD):    2.966ns
+    Clock Pessimism Removal (CPR):    0.241ns
+  Clock Net Delay (Source):      2.750ns (routing 1.450ns, distribution 1.300ns)
+  Clock Net Delay (Destination): 3.035ns (routing 1.584ns, distribution 1.451ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181     0.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     0.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.750     2.966    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X48Y112        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/d_g_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y112        FDRE (Prop_HFF2_SLICEL_C_Q)
+                                                      0.113     3.079 r  camera_bd_i/nanodet_0/inst/u_pw/d_g_reg[2]/Q
+                         net (fo=1, routed)           0.094     3.173    camera_bd_i/nanodet_0/inst/u_pw/d_g[2]
+    SLICE_X47Y112        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/e1g_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.035     3.302    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X47Y112        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/e1g_reg[2]/C
+                         clock pessimism             -0.241     3.061    
+    SLICE_X47Y112        FDRE (Hold_DFF2_SLICEL_C_D)
+                                                      0.102     3.163    camera_bd_i/nanodet_0/inst/u_pw/e1g_reg[2]
+  -------------------------------------------------------------------
+                         required time                         -3.163    
+                         arrival time                           3.173    
+  -------------------------------------------------------------------
+                         slack                                  0.010    
+
+Slack (MET) :             0.010ns  (arrival time - required time)
+  Source:                 camera_bd_i/nanodet_0/inst/u_pw/acc_reg[156][22]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[156][22]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_pl_0 rise@0.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        0.227ns  (logic 0.112ns (49.324%)  route 0.115ns (50.676%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.116ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    3.297ns
+    Source Clock Delay      (SCD):    2.939ns
+    Clock Pessimism Removal (CPR):    0.241ns
+  Clock Net Delay (Source):      2.723ns (routing 1.450ns, distribution 1.273ns)
+  Clock Net Delay (Destination): 3.030ns (routing 1.584ns, distribution 1.446ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181     0.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     0.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.723     2.939    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X43Y117        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/acc_reg[156][22]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X43Y117        FDRE (Prop_GFF_SLICEM_C_Q)
+                                                      0.112     3.051 r  camera_bd_i/nanodet_0/inst/u_pw/acc_reg[156][22]/Q
+                         net (fo=2, routed)           0.115     3.166    camera_bd_i/nanodet_0/inst/u_pw/acc_reg[156]_1296[22]
+    SLICE_X42Y117        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[156][22]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.030     3.297    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X42Y117        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[156][22]/C
+                         clock pessimism             -0.241     3.056    
+    SLICE_X42Y117        FDRE (Hold_EFF_SLICEL_C_D)
+                                                      0.101     3.157    camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[156][22]
+  -------------------------------------------------------------------
+                         required time                         -3.157    
+                         arrival time                           3.166    
+  -------------------------------------------------------------------
+                         slack                                  0.010    
+
+Slack (MET) :             0.010ns  (arrival time - required time)
+  Source:                 camera_bd_i/nanodet_0/inst/u_pw/acc_reg[213][15]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[213][15]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_pl_0 rise@0.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        0.242ns  (logic 0.112ns (46.268%)  route 0.130ns (53.732%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.130ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    3.460ns
+    Source Clock Delay      (SCD):    3.091ns
+    Clock Pessimism Removal (CPR):    0.238ns
+  Clock Net Delay (Source):      2.875ns (routing 1.450ns, distribution 1.425ns)
+  Clock Net Delay (Destination): 3.193ns (routing 1.584ns, distribution 1.609ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181     0.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     0.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.875     3.091    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X4Y217         FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/acc_reg[213][15]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X4Y217         FDRE (Prop_HFF_SLICEM_C_Q)
+                                                      0.112     3.203 r  camera_bd_i/nanodet_0/inst/u_pw/acc_reg[213][15]/Q
+                         net (fo=2, routed)           0.130     3.333    camera_bd_i/nanodet_0/inst/u_pw/acc_reg[213]_1577[15]
+    SLICE_X3Y218         FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[213][15]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.193     3.460    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X3Y218         FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[213][15]/C
+                         clock pessimism             -0.238     3.222    
+    SLICE_X3Y218         FDRE (Hold_EFF2_SLICEL_C_D)
+                                                      0.102     3.324    camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[213][15]
+  -------------------------------------------------------------------
+                         required time                         -3.324    
+                         arrival time                           3.333    
+  -------------------------------------------------------------------
+                         slack                                  0.010    
+
+Slack (MET) :             0.010ns  (arrival time - required time)
+  Source:                 camera_bd_i/nanodet_0/inst/u_pw/acc_reg[217][16]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[217][16]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_pl_0 rise@0.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        0.232ns  (logic 0.112ns (48.262%)  route 0.120ns (51.738%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.121ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    3.366ns
+    Source Clock Delay      (SCD):    3.006ns
+    Clock Pessimism Removal (CPR):    0.239ns
+  Clock Net Delay (Source):      2.790ns (routing 1.450ns, distribution 1.340ns)
+  Clock Net Delay (Destination): 3.099ns (routing 1.584ns, distribution 1.515ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181     0.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     0.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.790     3.006    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X44Y192        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/acc_reg[217][16]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X44Y192        FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.112     3.118 r  camera_bd_i/nanodet_0/inst/u_pw/acc_reg[217][16]/Q
+                         net (fo=2, routed)           0.120     3.238    camera_bd_i/nanodet_0/inst/u_pw/acc_reg[217]_345[16]
+    SLICE_X46Y192        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[217][16]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.099     3.366    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X46Y192        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[217][16]/C
+                         clock pessimism             -0.239     3.128    
+    SLICE_X46Y192        FDRE (Hold_FFF_SLICEL_C_D)
+                                                      0.101     3.229    camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[217][16]
+  -------------------------------------------------------------------
+                         required time                         -3.229    
+                         arrival time                           3.238    
+  -------------------------------------------------------------------
+                         slack                                  0.010    
+
+Slack (MET) :             0.010ns  (arrival time - required time)
+  Source:                 camera_bd_i/alarm_core_0/inst/u_eng/racc_reg[48]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/alarm_core_0/inst/u_eng/rnew_reg[48]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_pl_0 rise@0.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        0.213ns  (logic 0.112ns (52.565%)  route 0.101ns (47.435%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.100ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    3.229ns
+    Source Clock Delay      (SCD):    2.889ns
+    Clock Pessimism Removal (CPR):    0.240ns
+  Clock Net Delay (Source):      2.673ns (routing 1.450ns, distribution 1.223ns)
+  Clock Net Delay (Destination): 2.962ns (routing 1.584ns, distribution 1.378ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181     0.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     0.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.673     2.889    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X23Y137        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/racc_reg[48]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X23Y137        FDRE (Prop_HFF_SLICEL_C_Q)
+                                                      0.112     3.001 r  camera_bd_i/alarm_core_0/inst/u_eng/racc_reg[48]/Q
+                         net (fo=2, routed)           0.101     3.102    camera_bd_i/alarm_core_0/inst/u_eng/racc_reg_n_0_[48]
+    SLICE_X24Y137        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rnew_reg[48]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.962     3.229    camera_bd_i/alarm_core_0/inst/u_eng/aclk
+    SLICE_X24Y137        FDRE                                         r  camera_bd_i/alarm_core_0/inst/u_eng/rnew_reg[48]/C
+                         clock pessimism             -0.240     2.989    
+    SLICE_X24Y137        FDRE (Hold_HFF2_SLICEM_C_D)
+                                                      0.103     3.092    camera_bd_i/alarm_core_0/inst/u_eng/rnew_reg[48]
+  -------------------------------------------------------------------
+                         required time                         -3.092    
+                         arrival time                           3.102    
+  -------------------------------------------------------------------
+                         slack                                  0.010    
+
+Slack (MET) :             0.010ns  (arrival time - required time)
+  Source:                 camera_bd_i/nanodet_0/inst/u_pw/acc_reg[177][30]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[177][30]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_pl_0 rise@0.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        0.283ns  (logic 0.112ns (39.566%)  route 0.171ns (60.434%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.172ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    3.389ns
+    Source Clock Delay      (SCD):    3.029ns
+    Clock Pessimism Removal (CPR):    0.188ns
+  Clock Net Delay (Source):      2.813ns (routing 1.450ns, distribution 1.363ns)
+  Clock Net Delay (Destination): 3.122ns (routing 1.584ns, distribution 1.538ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181     0.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     0.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.813     3.029    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X58Y62         FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/acc_reg[177][30]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X58Y62         FDRE (Prop_GFF_SLICEM_C_Q)
+                                                      0.112     3.141 r  camera_bd_i/nanodet_0/inst/u_pw/acc_reg[177][30]/Q
+                         net (fo=2, routed)           0.171     3.312    camera_bd_i/nanodet_0/inst/u_pw/acc_reg[177]_1463[30]
+    SLICE_X58Y57         FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[177][30]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.122     3.389    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X58Y57         FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[177][30]/C
+                         clock pessimism             -0.188     3.201    
+    SLICE_X58Y57         FDRE (Hold_FFF_SLICEM_C_D)
+                                                      0.101     3.302    camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[177][30]
+  -------------------------------------------------------------------
+                         required time                         -3.302    
+                         arrival time                           3.312    
+  -------------------------------------------------------------------
+                         slack                                  0.010    
+
+Slack (MET) :             0.010ns  (arrival time - required time)
+  Source:                 camera_bd_i/nanodet_0/inst/u_pw/acc_reg[412][3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[412][3]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_pl_0 rise@0.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        0.224ns  (logic 0.112ns (49.985%)  route 0.112ns (50.015%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.113ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    3.376ns
+    Source Clock Delay      (SCD):    3.023ns
+    Clock Pessimism Removal (CPR):    0.240ns
+  Clock Net Delay (Source):      2.807ns (routing 1.450ns, distribution 1.357ns)
+  Clock Net Delay (Destination): 3.109ns (routing 1.584ns, distribution 1.525ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181     0.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     0.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.807     3.023    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X58Y111        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/acc_reg[412][3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X58Y111        FDRE (Prop_DFF_SLICEM_C_Q)
+                                                      0.112     3.135 r  camera_bd_i/nanodet_0/inst/u_pw/acc_reg[412][3]/Q
+                         net (fo=2, routed)           0.112     3.247    camera_bd_i/nanodet_0/inst/u_pw/acc_reg[412]_1307[3]
+    SLICE_X57Y111        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[412][3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.109     3.376    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X57Y111        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[412][3]/C
+                         clock pessimism             -0.240     3.136    
+    SLICE_X57Y111        FDRE (Hold_EFF_SLICEL_C_D)
+                                                      0.101     3.237    camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[412][3]
+  -------------------------------------------------------------------
+                         required time                         -3.237    
+                         arrival time                           3.247    
+  -------------------------------------------------------------------
+                         slack                                  0.010    
+
+Slack (MET) :             0.010ns  (arrival time - required time)
+  Source:                 camera_bd_i/nanodet_0/inst/u_pw/acc_reg[310][18]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[310][18]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_pl_0 rise@0.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        0.309ns  (logic 0.112ns (36.238%)  route 0.197ns (63.762%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.199ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    3.354ns
+    Source Clock Delay      (SCD):    2.918ns
+    Clock Pessimism Removal (CPR):    0.237ns
+  Clock Net Delay (Source):      2.702ns (routing 1.450ns, distribution 1.252ns)
+  Clock Net Delay (Destination): 3.087ns (routing 1.584ns, distribution 1.503ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181     0.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     0.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.702     2.918    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X38Y231        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/acc_reg[310][18]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X38Y231        FDRE (Prop_CFF_SLICEM_C_Q)
+                                                      0.112     3.030 r  camera_bd_i/nanodet_0/inst/u_pw/acc_reg[310][18]/Q
+                         net (fo=2, routed)           0.197     3.227    camera_bd_i/nanodet_0/inst/u_pw/acc_reg[310]_431[18]
+    SLICE_X41Y231        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[310][18]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       3.087     3.354    camera_bd_i/nanodet_0/inst/u_pw/aclk
+    SLICE_X41Y231        FDRE                                         r  camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[310][18]/C
+                         clock pessimism             -0.237     3.116    
+    SLICE_X41Y231        FDRE (Hold_GFF_SLICEM_C_D)
+                                                      0.100     3.216    camera_bd_i/nanodet_0/inst/u_pw/shadow_reg[310][18]
+  -------------------------------------------------------------------
+                         required time                         -3.216    
+                         arrival time                           3.227    
+  -------------------------------------------------------------------
+                         slack                                  0.010    
+
+Slack (MET) :             0.010ns  (arrival time - required time)
+  Source:                 camera_bd_i/smc_ctrl/inst/switchboards/aw_switchboard/inst/gen_mi[0].inst_opipe_payld/gen_pipe[1].pipe_reg[1][11]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            camera_bd_i/smc_ctrl/inst/m02_nodes/m02_aw_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0_31_0_13/RAMF_D1/I
+                            (rising edge-triggered cell RAMD32 clocked by clk_pl_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_pl_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_pl_0 rise@0.000ns - clk_pl_0 rise@0.000ns)
+  Data Path Delay:        0.274ns  (logic 0.112ns (40.876%)  route 0.162ns (59.124%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.184ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    3.257ns
+    Source Clock Delay      (SCD):    2.837ns
+    Clock Pessimism Removal (CPR):    0.236ns
+  Clock Net Delay (Source):      2.621ns (routing 1.450ns, distribution 1.171ns)
+  Clock Net Delay (Destination): 2.990ns (routing 1.584ns, distribution 1.406ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.181     0.181    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.035     0.216 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.621     2.837    camera_bd_i/smc_ctrl/inst/switchboards/aw_switchboard/inst/gen_mi[0].inst_opipe_payld/aclk
+    SLICE_X37Y96         FDRE                                         r  camera_bd_i/smc_ctrl/inst/switchboards/aw_switchboard/inst/gen_mi[0].inst_opipe_payld/gen_pipe[1].pipe_reg[1][11]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X37Y96         FDRE (Prop_GFF_SLICEM_C_Q)
+                                                      0.112     2.949 r  camera_bd_i/smc_ctrl/inst/switchboards/aw_switchboard/inst/gen_mi[0].inst_opipe_payld/gen_pipe[1].pipe_reg[1][11]/Q
+                         net (fo=1, routed)           0.162     3.111    camera_bd_i/smc_ctrl/inst/m02_nodes/m02_aw_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0_31_0_13/DIF1
+    SLICE_X38Y96         RAMD32                                       r  camera_bd_i/smc_ctrl/inst/m02_nodes/m02_aw_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0_31_0_13/RAMF_D1/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.229     0.229    camera_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y80        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.038     0.267 r  camera_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y1 (CLOCK_ROOT)    net (fo=79709, routed)       2.990     3.257    camera_bd_i/smc_ctrl/inst/m02_nodes/m02_aw_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0_31_0_13/WCLK
+    SLICE_X38Y96         RAMD32                                       r  camera_bd_i/smc_ctrl/inst/m02_nodes/m02_aw_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0_31_0_13/RAMF_D1/CLK
+                         clock pessimism             -0.236     3.021    
+    SLICE_X38Y96         RAMD32 (Hold_F6LUT_SLICEM_CLK_I)
+                                                      0.080     3.101    camera_bd_i/smc_ctrl/inst/m02_nodes/m02_aw_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0_31_0_13/RAMF_D1
+  -------------------------------------------------------------------
+                         required time                         -3.101    
+                         arrival time                           3.111    
+  -------------------------------------------------------------------
+                         slack                                  0.010    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk_pl_0
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0] }
+
+Check Type        Corner  Lib Pin             Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location       Pin
+Min Period        n/a     PS8/MAXIGP0ACLK     n/a            3.000         10.000      7.000      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/MAXIGP0ACLK
+Min Period        n/a     PS8/SAXIGP2RCLK     n/a            3.000         10.000      7.000      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/SAXIGP2RCLK
+Min Period        n/a     PS8/SAXIGP2WCLK     n/a            3.000         10.000      7.000      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/SAXIGP2WCLK
+Min Period        n/a     RAMB36E2/CLKARDCLK  n/a            1.960         10.000      8.040      RAMB36_X2Y19   camera_bd_i/alarm_core_0/inst/frm_reg_bram_0/CLKARDCLK
+Min Period        n/a     RAMB36E2/CLKARDCLK  n/a            1.960         10.000      8.040      RAMB36_X2Y20   camera_bd_i/alarm_core_0/inst/frm_reg_bram_1/CLKARDCLK
+Min Period        n/a     RAMB36E2/CLKARDCLK  n/a            1.960         10.000      8.040      RAMB36_X2Y21   camera_bd_i/alarm_core_0/inst/frm_reg_bram_2/CLKARDCLK
+Min Period        n/a     RAMB36E2/CLKARDCLK  n/a            1.960         10.000      8.040      RAMB36_X1Y28   camera_bd_i/alarm_core_0/inst/frm_reg_bram_3/CLKARDCLK
+Min Period        n/a     RAMB36E2/CLKARDCLK  n/a            1.960         10.000      8.040      RAMB36_X1Y29   camera_bd_i/alarm_core_0/inst/frm_reg_bram_4/CLKARDCLK
+Min Period        n/a     RAMB36E2/CLKARDCLK  n/a            1.960         10.000      8.040      RAMB36_X1Y20   camera_bd_i/alarm_core_0/inst/frm_reg_bram_5/CLKARDCLK
+Min Period        n/a     RAMB18E2/CLKARDCLK  n/a            1.960         10.000      8.040      RAMB18_X1Y42   camera_bd_i/alarm_core_0/inst/frm_reg_bram_6/CLKARDCLK
+Low Pulse Width   Slow    PS8/MAXIGP0ACLK     n/a            1.500         5.000       3.500      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/MAXIGP0ACLK
+Low Pulse Width   Fast    PS8/MAXIGP0ACLK     n/a            1.500         5.000       3.500      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/MAXIGP0ACLK
+Low Pulse Width   Slow    PS8/SAXIGP2RCLK     n/a            1.500         5.000       3.500      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/SAXIGP2RCLK
+Low Pulse Width   Fast    PS8/SAXIGP2RCLK     n/a            1.500         5.000       3.500      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/SAXIGP2RCLK
+Low Pulse Width   Slow    PS8/SAXIGP2WCLK     n/a            1.500         5.000       3.500      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/SAXIGP2WCLK
+Low Pulse Width   Fast    PS8/SAXIGP2WCLK     n/a            1.500         5.000       3.500      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/SAXIGP2WCLK
+Low Pulse Width   Slow    RAMD32/CLK          n/a            0.762         5.000       4.238      SLICE_X20Y143  camera_bd_i/alarm_core_0/inst/u_dbox/mem_reg_0_31_0_13/RAMA/CLK
+Low Pulse Width   Fast    RAMD32/CLK          n/a            0.762         5.000       4.238      SLICE_X20Y143  camera_bd_i/alarm_core_0/inst/u_dbox/mem_reg_0_31_0_13/RAMA/CLK
+Low Pulse Width   Slow    RAMD32/CLK          n/a            0.762         5.000       4.238      SLICE_X20Y143  camera_bd_i/alarm_core_0/inst/u_dbox/mem_reg_0_31_0_13/RAMA_D1/CLK
+Low Pulse Width   Fast    RAMD32/CLK          n/a            0.762         5.000       4.238      SLICE_X20Y143  camera_bd_i/alarm_core_0/inst/u_dbox/mem_reg_0_31_0_13/RAMA_D1/CLK
+High Pulse Width  Slow    PS8/MAXIGP0ACLK     n/a            1.500         5.000       3.500      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/MAXIGP0ACLK
+High Pulse Width  Fast    PS8/MAXIGP0ACLK     n/a            1.500         5.000       3.500      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/MAXIGP0ACLK
+High Pulse Width  Slow    PS8/SAXIGP2RCLK     n/a            1.500         5.000       3.500      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/SAXIGP2RCLK
+High Pulse Width  Fast    PS8/SAXIGP2RCLK     n/a            1.500         5.000       3.500      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/SAXIGP2RCLK
+High Pulse Width  Slow    PS8/SAXIGP2WCLK     n/a            1.500         5.000       3.500      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/SAXIGP2WCLK
+High Pulse Width  Fast    PS8/SAXIGP2WCLK     n/a            1.500         5.000       3.500      PS8_X0Y0       camera_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/SAXIGP2WCLK
+High Pulse Width  Slow    RAMD32/CLK          n/a            0.762         5.000       4.238      SLICE_X20Y143  camera_bd_i/alarm_core_0/inst/u_dbox/mem_reg_0_31_0_13/RAMA/CLK
+High Pulse Width  Fast    RAMD32/CLK          n/a            0.762         5.000       4.238      SLICE_X20Y143  camera_bd_i/alarm_core_0/inst/u_dbox/mem_reg_0_31_0_13/RAMA/CLK
+High Pulse Width  Slow    RAMD32/CLK          n/a            0.762         5.000       4.238      SLICE_X20Y143  camera_bd_i/alarm_core_0/inst/u_dbox/mem_reg_0_31_0_13/RAMA_D1/CLK
+High Pulse Width  Fast    RAMD32/CLK          n/a            0.762         5.000       4.238      SLICE_X20Y143  camera_bd_i/alarm_core_0/inst/u_dbox/mem_reg_0_31_0_13/RAMA_D1/CLK
+
+
+

@@ -1,0 +1,40 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.14998",
+   "Default View_TopLeft":"910,70",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port port-id_key_inc -pg 1 -lvl 0 -x 0 -y 330 -defaultsOSRD
+preplace port port-id_key_dec -pg 1 -lvl 0 -x 0 -y 360 -defaultsOSRD
+preplace port port-id_led_out -pg 1 -lvl 8 -x 2290 -y 320 -defaultsOSRD
+preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 4 -x 1160 -y 130 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 1 -x 190 -y 160 -defaultsOSRD
+preplace inst nanodet_0 -pg 1 -lvl 2 -x 480 -y 90 -defaultsOSRD
+preplace inst alarm_core_0 -pg 1 -lvl 6 -x 1890 -y 320 -defaultsOSRD
+preplace inst smc_ctrl -pg 1 -lvl 5 -x 1600 -y 120 -defaultsOSRD
+preplace inst axi_bram_ctrl_0 -pg 1 -lvl 6 -x 1890 -y 160 -defaultsOSRD
+preplace inst smc_data -pg 1 -lvl 3 -x 730 -y 100 -defaultsOSRD
+preplace inst axi_bram_ctrl_0_bram -pg 1 -lvl 7 -x 2150 -y 160 -defaultsOSRD
+preplace netloc alarm_core_0_led_out 1 6 2 NJ 320 NJ
+preplace netloc key_dec_1 1 0 6 NJ 360 NJ 360 NJ 360 NJ 360 NJ 360 NJ
+preplace netloc key_inc_1 1 0 6 20J 340 NJ 340 NJ 340 NJ 340 NJ 340 NJ
+preplace netloc proc_sys_reset_0_interconnect_aresetn 1 1 4 N 180 590 20 NJ 20 1470J
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 1 5 370 190 NJ 190 860J 30 NJ 30 1740
+preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 0 6 20 60 360 170 600 180 870 40 1460 200 1760
+preplace netloc zynq_ultra_ps_e_0_pl_resetn0 1 0 5 20 260 NJ 260 NJ 260 NJ 260 1450
+preplace netloc axi_bram_ctrl_0_BRAM_PORTA 1 6 1 N 150
+preplace netloc axi_bram_ctrl_0_BRAM_PORTB 1 6 1 N 170
+preplace netloc nanodet_0_m_axi 1 2 1 N 80
+preplace netloc smc_ctrl_M00_AXI 1 1 5 370 10 NJ 10 NJ 10 NJ 10 1730
+preplace netloc smc_ctrl_M01_AXI 1 5 1 1750 120n
+preplace netloc smc_ctrl_M02_AXI 1 5 1 N 140
+preplace netloc smc_data_M00_AXI 1 3 1 N 100
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM0_FPD 1 4 1 N 100
+levelinfo -pg 1 0 190 480 730 1160 1600 1890 2150 2290
+pagesize -pg 1 -db -bbox -sgen -100 0 2390 420
+"
+}
+{
+   "da_zynq_ultra_ps_e_cnt":"1"
+}

@@ -1,0 +1,110 @@
+{
+ "base": 262144,
+ "layers": [
+  {
+   "name": "pw cin=36 cout=24 off=0 step=1",
+   "off": 4096,
+   "size": 1120
+  },
+  {
+   "name": "pw cin=58 cout=58 off=1 step=2",
+   "off": 16384,
+   "size": 6400
+  },
+  {
+   "name": "pw cin=464 cout=96 off=96 step=1",
+   "off": 40960,
+   "size": 5120
+  },
+  {
+   "name": "pw cin=232 cout=232 off=0 step=2",
+   "off": 106496,
+   "size": 9216
+  },
+  {
+   "name": "pw cin=96 cout=36 off=0 step=1",
+   "off": 184320,
+   "size": 2112
+  },
+  {
+   "name": "pw cin=24 cout=58 off=0 step=2",
+   "off": 196608,
+   "size": 4352
+  },
+  {
+   "name": "dw K=3 s=2 c=24 max=1",
+   "off": 208896,
+   "size": 640
+  },
+  {
+   "name": "dw K=3 s=1 c=58 max=0",
+   "off": 217088,
+   "size": 3840
+  },
+  {
+   "name": "dw K=5 s=2 c=96 max=0",
+   "off": 233472,
+   "size": 1536
+  },
+  {
+   "name": "dw K=5 s=1 c=192 max=0",
+   "off": 249856,
+   "size": 7680
+  },
+  {
+   "name": "dw K=3 s=1 c=48 max=0",
+   "off": 266240,
+   "size": 2560
+  },
+  {
+   "name": "dw K=3 s=2 c=116 max=0",
+   "off": 278528,
+   "size": 2048
+  },
+  {
+   "name": "dw K=3 s=2 c=232 max=0",
+   "off": 286720,
+   "size": 512
+  },
+  {
+   "name": "dw K=5 s=1 c=96 max=0",
+   "off": 294912,
+   "size": 128
+  },
+  {
+   "name": "ew up=0 hasB=0 c=58",
+   "off": 303104,
+   "size": 3840
+  },
+  {
+   "name": "ew up=1 hasB=0 c=96",
+   "off": 311296,
+   "size": 15360
+  },
+  {
+   "name": "ew up=0 hasB=1 c=96",
+   "off": 331776,
+   "size": 3584
+  },
+  {
+   "name": "ew up=0 hasB=1 c=96",
+   "off": 344064,
+   "size": 1920
+  },
+  {
+   "name": "ew up=0 hasB=0 c=116",
+   "off": 356352,
+   "size": 768
+  },
+  {
+   "name": "ew up=0 hasB=1 c=96",
+   "off": 364544,
+   "size": 2560
+  },
+  {
+   "name": "ew up=0 hasB=1 c=96",
+   "off": 376832,
+   "size": 1536
+  }
+ ]
+}
